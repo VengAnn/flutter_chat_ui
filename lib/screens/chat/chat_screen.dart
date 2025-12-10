@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/localization/app_localizations.dart';
 import '../../core/models/message_model.dart';
 import '../../core/providers/chat_provider.dart';
 import '../../core/themes/app_colors.dart';
+import '../../core/widgets/connectivity_banner.dart';
 import '../../core/widgets/error_display.dart';
 import '../../core/widgets/loading_indicator.dart';
 import '../../core/widgets/user_avatar.dart';
@@ -102,8 +104,9 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
     final messages = chatState.messages.isEmpty
         ? demoMessages
         : chatState.messages;
+    final translate = AppLocalizations.of(context)!;
 
-    return Scaffold(
+    return ConnectivityScaffold(
       appBar: AppBar(
         title: Row(
           children: [
@@ -120,7 +123,7 @@ class _ChatScreenState extends ConsumerState<ChatScreen> {
                 children: [
                   const Text('John Doe', style: TextStyle(fontSize: 16)),
                   Text(
-                    'Online',
+                    translate.online,
                     style: TextStyle(
                       fontSize: 12,
                       color: AppColors.online,

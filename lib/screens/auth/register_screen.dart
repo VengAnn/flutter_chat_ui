@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/localization/app_localizations.dart';
 import '../../core/models/auth_state.dart';
 import '../../core/providers/auth_provider.dart';
 import '../../core/router/route_names.dart';
@@ -10,6 +11,7 @@ import '../../core/themes/app_typography.dart';
 import '../../core/utils/validators.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_text_field.dart';
+import '../../core/widgets/connectivity_banner.dart';
 
 /// Register screen
 class RegisterScreen extends ConsumerStatefulWidget {
@@ -65,7 +67,9 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
       }
     });
 
-    return Scaffold(
+    final translate = AppLocalizations.of(context)!;
+
+    return ConnectivityScaffold(
       appBar: AppBar(
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
@@ -81,10 +85,10 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 const SizedBox(height: 20),
-                Text('Create Account', style: AppTypography.h2),
+                Text(translate.createAccount, style: AppTypography.h2),
                 const SizedBox(height: 8),
                 Text(
-                  'Sign up to get started',
+                  translate.signUpStart,
                   style: AppTypography.bodyMedium.copyWith(
                     color: AppColors.grey500,
                   ),
@@ -93,7 +97,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                 // Name field
                 AppTextField(
                   controller: _nameController,
-                  hintText: 'Full Name',
+                  hintText: translate.fullName,
                   keyboardType: TextInputType.name,
                   textInputAction: TextInputAction.next,
                   prefixIcon: const Icon(Icons.person_outlined),
@@ -103,7 +107,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                 // Email field
                 AppTextField(
                   controller: _emailController,
-                  hintText: 'Email',
+                  hintText: translate.email,
                   keyboardType: TextInputType.emailAddress,
                   textInputAction: TextInputAction.next,
                   prefixIcon: const Icon(Icons.email_outlined),
@@ -113,7 +117,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                 // Password field
                 AppTextField(
                   controller: _passwordController,
-                  hintText: 'Password',
+                  hintText: translate.password,
                   obscureText: _obscurePassword,
                   textInputAction: TextInputAction.next,
                   prefixIcon: const Icon(Icons.lock_outlined),

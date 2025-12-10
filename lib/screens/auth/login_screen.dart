@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../core/localization/app_localizations.dart';
 import '../../core/models/auth_state.dart';
 import '../../core/providers/auth_provider.dart';
 import '../../core/router/route_names.dart';
@@ -10,6 +11,7 @@ import '../../core/themes/app_typography.dart';
 import '../../core/utils/validators.dart';
 import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_text_field.dart';
+import '../../core/widgets/connectivity_banner.dart';
 
 /// Login screen
 class LoginScreen extends ConsumerStatefulWidget {
@@ -59,7 +61,9 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       }
     });
 
-    return Scaffold(
+    final translate = AppLocalizations.of(context)!;
+
+    return ConnectivityScaffold(
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(24),
@@ -84,10 +88,10 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   ),
                 ),
                 const SizedBox(height: 32),
-                Text('Welcome Back', style: AppTypography.h2),
+                Text(translate.welcomeBack, style: AppTypography.h2),
                 const SizedBox(height: 8),
                 Text(
-                  'Sign in to continue chatting',
+                  translate.signInContinue,
                   style: AppTypography.bodyMedium.copyWith(
                     color: AppColors.grey500,
                   ),

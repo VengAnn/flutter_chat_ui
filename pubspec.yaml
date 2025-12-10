@@ -30,6 +30,9 @@ dependencies:
   equatable: ^2.0.7
   intl: ^0.20.1
 
+  # translations (En, Km, Vi, etc...)
+  flutter_localization: ^0.3.3
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -52,11 +55,11 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  generate: true
   uses-material-design: true
 
   # Assets
   assets:
-    - assets/translations/
     - assets/images/
     - assets/icons/
 

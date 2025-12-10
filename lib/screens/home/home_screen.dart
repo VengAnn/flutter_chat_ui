@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/localization/app_localizations.dart';
 import '../../core/models/conversation_model.dart';
 import '../../core/providers/home_provider.dart';
 import '../../core/themes/app_colors.dart';
 import '../../core/themes/app_typography.dart';
+import '../../core/widgets/connectivity_banner.dart';
 import '../../core/widgets/error_display.dart';
 import '../../core/widgets/loading_indicator.dart';
 import '../../core/widgets/user_avatar.dart';
@@ -17,10 +19,11 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final conversationsState = ref.watch(conversationsProvider);
+    final translate = AppLocalizations.of(context)!;
 
-    return Scaffold(
+    return ConnectivityScaffold(
       appBar: AppBar(
-        title: const Text('Messages'),
+        title: Text(translate.messages),
         actions: [
           IconButton(
             icon: const Icon(Icons.search),

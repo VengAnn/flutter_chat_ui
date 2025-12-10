@@ -1,6 +1,5 @@
 {
   "appName": "Chat UI",
-  
   "ok": "OK",
   "cancel": "Cancel",
   "save": "Save",
@@ -27,7 +26,6 @@
   "submit": "Submit",
   "continueText": "Continue",
   "skip": "Skip",
-
   "welcomeBack": "Welcome Back",
   "signInContinue": "Sign in to continue chatting",
   "createAccount": "Create Account",
@@ -47,7 +45,6 @@
   "continueApple": "Continue with Apple",
   "termsAgree": "By signing up, you agree to our Terms of Service and Privacy Policy",
   "logoutConfirm": "Are you sure you want to logout?",
-
   "required": "This field is required",
   "emailRequired": "Email is required",
   "emailInvalid": "Please enter a valid email",
@@ -56,7 +53,6 @@
   "passwordMatch": "Passwords do not match",
   "nameRequired": "Name is required",
   "nameMin": "Name must be at least 2 characters",
-
   "messages": "Messages",
   "chats": "Chats",
   "online": "Online",
@@ -66,7 +62,6 @@
   "startConversation": "Start a new conversation",
   "newMessage": "New Message",
   "searchConversations": "Search conversations...",
-
   "typeMessage": "Type a message...",
   "send": "Send",
   "reply": "Reply",
@@ -78,17 +73,16 @@
   "today": "Today",
   "yesterday": "Yesterday",
   "justNow": "Just now",
-  "minutesAgo": "{count} minutes ago",
-  "hoursAgo": "{count} hours ago",
-  "daysAgo": "{count} days ago",
-  "lastSeen": "Last seen {time}",
+  "minutesAgo": "minutes ago",
+  "hoursAgo": "hours ago",
+  "daysAgo": "days ago",
+  "lastSeen": "Last seen",
   "attachment": "Attachment",
   "photo": "Photo",
   "video": "Video",
   "document": "Document",
   "location": "Location",
   "voiceMessage": "Voice message",
-
   "account": "Account",
   "notifications": "Notifications",
   "privacy": "Privacy",
@@ -98,14 +92,12 @@
   "about": "About",
   "help": "Help & Support",
   "version": "Version",
-
   "noInternet": "No internet connection",
   "connected": "Connected to internet",
   "wifi": "Connected via WiFi",
   "mobile": "Connected via Mobile Data",
   "reconnecting": "Reconnecting...",
   "connectionLost": "Connection lost",
-
   "errorUnknown": "An unexpected error occurred",
   "errorNetwork": "Network error. Please check your connection",
   "errorServer": "Server error. Please try again later",

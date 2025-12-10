@@ -1,0 +1,135 @@
+{
+  "app_name": "ជជែក UI",
+  
+  "common": {
+    "ok": "យល់ព្រម",
+    "cancel": "បោះបង់",
+    "save": "រក្សាទុក",
+    "delete": "លុប",
+    "edit": "កែសម្រួល",
+    "close": "បិទ",
+    "back": "ត្រឡប់",
+    "next": "បន្ទាប់",
+    "done": "រួចរាល់",
+    "retry": "ព្យាយាមម្តងទៀត",
+    "loading": "កំពុងផ្ទុក...",
+    "error": "កំហុស",
+    "success": "ជោគជ័យ",
+    "warning": "ការព្រមាន",
+    "confirm": "បញ្ជាក់",
+    "yes": "បាទ/ចាស",
+    "no": "ទេ",
+    "search": "ស្វែងរក",
+    "settings": "ការកំណត់",
+    "profile": "គណនី",
+    "logout": "ចាកចេញ",
+    "login": "ចូល",
+    "register": "ចុះឈ្មោះ",
+    "submit": "បញ្ជូន",
+    "continue": "បន្ត",
+    "skip": "រំលង"
+  },
+
+  "auth": {
+    "welcome_back": "សូមស្វាគមន៍ការត្រឡប់មកវិញ",
+    "sign_in_continue": "ចូលដើម្បីបន្តជជែក",
+    "create_account": "បង្កើតគណនី",
+    "sign_up_start": "ចុះឈ្មោះដើម្បីចាប់ផ្តើម",
+    "email": "អ៊ីមែល",
+    "password": "ពាក្យសម្ងាត់",
+    "confirm_password": "បញ្ជាក់ពាក្យសម្ងាត់",
+    "full_name": "ឈ្មោះពេញ",
+    "forgot_password": "ភ្លេចពាក្យសម្ងាត់?",
+    "sign_in": "ចូល",
+    "sign_up": "ចុះឈ្មោះ",
+    "no_account": "មិនមានគណនីមែនទេ?",
+    "have_account": "មានគណនីរួចហើយ?",
+    "or": "ឬ",
+    "continue_google": "បន្តជាមួយ Google",
+    "continue_facebook": "បន្តជាមួយ Facebook",
+    "continue_apple": "បន្តជាមួយ Apple",
+    "terms_agree": "ការចុះឈ្មោះមានន័យថាអ្នកយល់ព្រមលើលក្ខខណ្ឌនិងគោលការណ៍ភាពឯកជន",
+    "logout_confirm": "តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?"
+  },
+
+  "validation": {
+    "required": "ចាំបាច់ត្រូវបំពេញ",
+    "email_required": "សូមបញ្ចូលអ៊ីមែល",
+    "email_invalid": "សូមបញ្ចូលអ៊ីមែលត្រឹមត្រូវ",
+    "password_required": "សូមបញ្ចូលពាក្យសម្ងាត់",
+    "password_min": "ពាក្យសម្ងាត់ត្រូវមានយ៉ាងហោចណាស់ ៨ តួអក្សរ",
+    "password_match": "ពាក្យសម្ងាត់មិនត្រូវគ្នា",
+    "name_required": "សូមបញ្ចូលឈ្មោះ",
+    "name_min": "ឈ្មោះត្រូវមានយ៉ាងហោចណាស់ ២ តួអក្សរ"
+  },
+
+  "home": {
+    "messages": "សារ",
+    "chats": "ការជជែក",
+    "online": "សកម្ម",
+    "offline": "អសកម្ម",
+    "typing": "កំពុងវាយ...",
+    "no_messages": "មិនមានសារនៅឡើយ",
+    "start_conversation": "ចាប់ផ្តើមការសន្ទនាថ្មី",
+    "new_message": "សារថ្មី",
+    "search_conversations": "ស្វែងរកការសន្ទនា..."
+  },
+
+  "chat": {
+    "type_message": "វាយសារ...",
+    "send": "ផ្ញើ",
+    "reply": "ឆ្លើយតប",
+    "copy": "ចម្លង",
+    "forward": "បញ្ជូនបន្ត",
+    "delete": "លុប",
+    "delete_message": "លុបសារ",
+    "delete_confirm": "តើអ្នកប្រាកដថាចង់លុបសារនេះមែនទេ?",
+    "message_deleted": "សារត្រូវបានលុប",
+    "today": "ថ្ងៃនេះ",
+    "yesterday": "ម្សិលមិញ",
+    "just_now": "ឥឡូវនេះ",
+    "minutes_ago": "{count} នាទីមុន",
+    "hours_ago": "{count} ម៉ោងមុន",
+    "days_ago": "{count} ថ្ងៃមុន",
+    "online": "សកម្ម",
+    "last_seen": "បានឃើញចុងក្រោយ {time}",
+    "attachment": "ឯកសារភ្ជាប់",
+    "photo": "រូបភាព",
+    "video": "វីដេអូ",
+    "document": "ឯកសារ",
+    "location": "ទីតាំង",
+    "voice_message": "សារសម្លេង"
+  },
+
+  "settings": {
+    "settings": "ការកំណត់",
+    "account": "គណនី",
+    "notifications": "ការជូនដំណឹង",
+    "privacy": "ភាពឯកជន",
+    "appearance": "រូបរាង",
+    "language": "ភាសា",
+    "dark_mode": "របៀបងងឹត",
+    "about": "អំពី",
+    "help": "ជំនួយ និងការគាំទ្រ",
+    "version": "កំណែ"
+  },
+
+  "network": {
+    "no_internet": "គ្មានការតភ្ជាប់អ៊ីនធឺណិត",
+    "connected": "បានតភ្ជាប់អ៊ីនធឺណិត",
+    "wifi": "បានតភ្ជាប់តាម WiFi",
+    "mobile": "បានតភ្ជាប់តាមទិន្នន័យទូរស័ព្ទ",
+    "reconnecting": "កំពុងភ្ជាប់ឡើងវិញ...",
+    "connection_lost": "បាត់បង់ការតភ្ជាប់"
+  },
+
+  "errors": {
+    "unknown": "មានបញ្ហាមិនរំពឹងទុកបានកើតឡើង",
+    "network": "បញ្ហាបណ្តាញ។ សូមពិនិត្យការតភ្ជាប់របស់អ្នក",
+    "server": "បញ្ហាម៉ាស៊ីនមេ។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ",
+    "timeout": "អស់ពេលស្នើសុំ។ សូមព្យាយាមម្តងទៀត",
+    "unauthorized": "វគ្គផុតកំណត់។ សូមចូលម្តងទៀត",
+    "not_found": "រកមិនឃើញធនធាន",
+    "something_wrong": "មានអ្វីមួយខុសប្រក្រតី"
+  }
+}
